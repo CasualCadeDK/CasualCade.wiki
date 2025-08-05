@@ -14,11 +14,11 @@ COMMUNITY GUIDELINES:
 
 KRIMINELLE REGLER
 
--Ingen tilfældigt drab - Du må ikke dræbe uden en god RP-grund..
--Planlæg røverier ordentligt - Røverier kræver god planlægning og realistisk RP.
--Kriminelle handlinger kræver RP - Alt kriminalitet skal ske med god og troværdig rollespil.
--Ingen overdrevet kriminalitet - Hold det realistisk. Du er ikke en superhelt. Gør det mere med et team.
--Overhold cooldowns - Efter store røverier skal der være ventetid, før du laver nyt. (Og du skal opføre dig som en der på flugt gem dig osv)
+- Ingen tilfældigt drab - Du må ikke dræbe uden en god RP-grund..
+- Planlæg røverier ordentligt - Røverier kræver god planlægning og realistisk RP.
+- Kriminelle handlinger kræver RP - Alt kriminalitet skal ske med god og troværdig rollespil.
+- Ingen overdrevet kriminalitet - Hold det realistisk. Du er ikke en superhelt. Gør det mere med et team.
+- Overhold cooldowns - Efter store røverier skal der være ventetid, før du laver nyt. (Og du skal opføre dig som en der på flugt gem dig osv)
 
 
 GUIDELINES Definitioner:
