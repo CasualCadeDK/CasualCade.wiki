@@ -2,7 +2,8 @@ Disse er set som guidelines i stedet for regler, da vi satser på at skabe et fr
 
 Dette er også efterspurgt af mange spillere som vil have et seriøst roleplay og derfor håber vi at dette tilfredsstiller alle parter. Skriv endelig til os hvis der er noget uforståelig eller du er uenig med, vi er meget åbne for diskussioner.
 
-COMMUNITY GUIDELINES:
+# COMMUNITY GUIDELINES:
+
  - Ingen former for spam
 - Spam er set som beskeder, der gentages eller skrives i all-caps, hvis det tages i betragtning som en del af roleplay, så er det fint.
  - Ingen former for brug af samtaler eller ting du har fået af vide fra discord eller anden kommunikation
@@ -12,7 +13,7 @@ COMMUNITY GUIDELINES:
 - Vi giver værktøjer der gør at du kan skabe sjove scenarier men lad vær med at udnytte det.
 
 
-KRIMINELLE REGLER
+# KRIMINELLE REGLER
 
 - Ingen tilfældigt drab - Du må ikke dræbe uden en god RP-grund..
 - Planlæg røverier ordentligt - Røverier kræver god planlægning og realistisk RP.
@@ -21,7 +22,8 @@ KRIMINELLE REGLER
 - Overhold cooldowns - Efter store røverier skal der være ventetid, før du laver nyt. (Og du skal opføre dig som en der på flugt gem dig osv)
 
 
-GUIDELINES Definitioner:
+# GUIDELINES Definitioner:
+
 - OOC står for Out-Of-Character som betyder at den karakter du har fået ind på serveren ikke må snakke om ting der foregår uden for servern 
 - CK står for Character-Kill som betyder at din karakter bliver dræbt hvor der er et godt RP baggrund til at 
   du er død / blev dræbt det skal godkendes af politiet dog
