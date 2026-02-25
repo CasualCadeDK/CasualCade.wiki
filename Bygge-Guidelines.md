@@ -90,7 +90,7 @@ Det er desværre ikke muligt at lave baner til dette mini-game (endnu).
 # Survival Games
 - Placer mindst 10 start positioner
 - Placer kister rundt i banen, du skal ikke fylde noget i dem
-- Sørg for man kan komme til spawn fra alle steder, også uden brug af elytra + rakektter
+- Sørg for man kan komme til spawn fra alle steder, også uden brug af elytra + rakeketter
 - Sørg for at der altid er en udvej lige meget hvilken størrelse borderen er
 
 # TNT-Run
