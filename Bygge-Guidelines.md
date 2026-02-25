@@ -1,10 +1,5 @@
-
-Område = Et firkantet område 
-
-
-
 # Animal Slaughter
-- Flat spille-område, mindst 10x10 (dyrene spawner i dettte område)
+- Flat mindst 10x10 område (dyrene spawner i dettte område)
 
 # Bedwars
 - Mindst 2 hold, højst 10 hold
@@ -33,25 +28,28 @@ Område = Et firkantet område
 - Spawn-point for hvert hold må ikke være lige ved flaget, helst 10 blocks væk
 
 # Disasters
-- Maks 50x50x50
+- Maks 100x100x100 (XYZ)
+- Spawn skal være i midten
 
 # Dodgeball
 - Ingen krav
 
 # Hole In The Wall
 - Platformen skal være med blocks der ikke kan rykkes af pistons eller slime-blocks
-- Maks 10x10
-- Der skal være plads til væggene 10 blocks væk fra platformen
+- Maks flat 10x10
+- Der skal være plads til væggene 10 blocks væk fra platformen i alle 4 retninger
 
 # Knockout
-- Banen skal have huller/ender til flat void/vand/lava
-- Man skal kunne blive slået ud fra alle positioner
+- Banen skal have huller/ender
+- Når man falder udover banen, skal man falde ned i et flat område eller intet (void)
+- Man skal kunne blive slået ud fra alle eller fleste positioner
 
 # Lucky Race
-- Brug Emerald_Blocks til at placere en lucky block
+- Brug Emerald_Blocks til at vise hvor der må placeres en lucky block
+    - Emerald blocks må ikke bruges til andet
 - Der skal være 3x3x3 tomt plads med 3x3 solid blocks under emerald block
-- Emerald_Blocks skal være minimum 4 blocks fra hinanden.
-- Mindst 100 Emerald_Blocks skal placeres, man kan placere flere
+- Emerald_Blocks skal være minimum 4 blocks fra hinanden
+- Mindst 100 Emerald_Blocks skal placeres, flere kan placeres
 
 # Mace Roll
 Det er desværre ikke muligt at lave baner til dette mini-game (endnu).
@@ -66,7 +64,8 @@ Det er desværre ikke muligt at lave baner til dette mini-game (endnu).
 - Mindst 100 Emerald_Blocks skal placeres, man kan placere flere
 
 # Only Up
-- Målet er default ved Y=300 men kan justeres per bane
+- Spawn skal være under Y=300
+- Målet er at opnå Y=300 men kan justeres per bane
 
 # PacMan
 - Skal være flat med mure hvor der er 5x5 plads til ghost kan navigere
@@ -89,13 +88,14 @@ Det er desværre ikke muligt at lave baner til dette mini-game (endnu).
 - Alle blocks, som spillere kan gå på, skal være sne-blocks
 
 # Survival Games
-- Placer mindst 12 start positioner
-- Placer mange kister rundt i banen
+- Placer mindst 10 start positioner
+- Placer kister rundt i banen, du skal ikke fylde noget i dem
 - Sørg for man kan komme til spawn fra alle steder, også uden brug af elytra + rakektter
 - Sørg for at der altid er en udvej lige meget hvilken størrelse borderen er
 
 # TNT-Run
-- Alle blocks, spillere kan stå på, skal være normal sand, TNT under er ikke nødvendigt
+- Alle blocks, spillere kan stå på, skal være normal sand eller gravel, TNT under er ikke nødvendigt
+- Der må ikke være noget steder man kan stå eller hænge som ikke er sand eller gravel (god-spots)
 
 # UHC
 Det er desværre ikke muligt at lave baner til dette mini-game (endnu).
