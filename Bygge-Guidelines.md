@@ -1,9 +1,12 @@
+### For alle mini-games skal opfylde disse krav
+- Start positionen skal være en hel solid block, det må ikke være en slab/stair eller lignende.
+
 # Animal Slaughter
-- Flat mindst 10x10 område (dyrene spawner i dettte område)
+- Flat mindst 10x10 område ved center af start position (dyrene spawner i dette område)
 
 # Bedwars
 - Mindst 2 hold, højst 10 hold
-- Hvert spawn-point skal være mindst 20 blocks væk fra andre hold
+- Hvert spawn-point skal være mindst 20 blocks væk fra andre hold og deres senge
 - Hvert hold skal have en seng 10 blocks nærheden af deres egen spawn-point
 - Brug kun hvid uld. Uldet bliver erstattet med farven tilsvarende holdet op til 25 blocks fra egen spawn-point
 
@@ -15,28 +18,28 @@
 - Banen skal være lukket i blocks der ikke kan springes (bedrock, obsidian, barrier etc.)
 
 # Build Battle
-- Brug helst 25x25x25 plot med græs i bunden.
+- Brug helst 25x25x25 plot med græs i bunden
+- Der skal være et ekstra lag af solide blocks under gulvet.
 - Plottet skal være lukket inden med solide mur rundt
 
 # Color Stand
 - Brug concrete-farver til platformen
-- Systemet vil kun bruge de concrete-farver som er placeret 15 blocks i nærheden
+- Systemet vil kun bruge de concrete-farver som er placeret 15 blocks i nærheden fra start position
 
 # CTF
 - Kun 2 hold (Rød & Blå)
-- Flaget er en Banner placeret på en solid block, må ikke hænge
-- Spawn-point for hvert hold må ikke være lige ved flaget, helst 10 blocks væk
+- Flaget er en stående Banner, må ikke hænge
 
 # Disasters
 - Maks 100x100x100 (XYZ)
-- Spawn skal være i midten
+- Start position skal være i midten
 
 # Dodgeball
 - Ingen krav
 
 # Hole In The Wall
 - Platformen skal være med blocks der ikke kan rykkes af pistons eller slime-blocks
-- Maks flat 10x10
+- Maks flad platform 10x10
 - Der skal være plads til væggene 10 blocks væk fra platformen i alle 4 retninger
 
 # Knockout
@@ -53,6 +56,7 @@
 
 # Mace Roll
 Det er desværre ikke muligt at lave baner til dette mini-game (endnu).
+Det er fordi disse baner er lavet dynamiske, hvilket betyder at banen udvider/skrumper ud fra antal deltagere.
 
 # Murder Mystery
 - Ingen krav
@@ -81,17 +85,17 @@ Det er desværre ikke muligt at lave baner til dette mini-game (endnu).
 - Målet skal være et firkantet område
 
 # Sky Wars
-- Sørg for det er muligt at tilgå mindst 1 kiste per spiller for at få blocks til at bygge med
+- Sørg for det er muligt at tilgå mindst 1 kiste per spiller for at få blocks til at bygge med.
 - Tilføj spawn områder hvor hver spiller starter (bare brug en emerald block eller lignende.)
 
 # Spleef
 - Alle blocks, som spillere kan gå på, skal være sne-blocks
 
 # Survival Games
-- Placer mindst 10 start positioner
-- Placer kister rundt i banen, du skal ikke fylde noget i dem
-- Sørg for man kan komme til spawn fra alle steder, også uden brug af elytra + rakeketter
-- Sørg for at der altid er en udvej lige meget hvilken størrelse borderen er
+- Placer mindst 1 start position, flere ville være bedre.
+- Placer kister rundt i banen, du skal ikke fylde noget i dem.
+- Sørg for man kan komme til spawn fra alle steder, også uden brug af elytra + rakeketter.
+- Sørg for at der altid er en vej til midten, lige meget hvilken størrelse borderen er.
 
 # TNT-Run
 - Alle blocks, spillere kan stå på, skal være normal sand eller gravel, TNT under er ikke nødvendigt
@@ -99,6 +103,7 @@ Det er desværre ikke muligt at lave baner til dette mini-game (endnu).
 
 # UHC
 Det er desværre ikke muligt at lave baner til dette mini-game (endnu).
+Det skyldes at dette mini-game bruger Minecraft's standard vanilla verden.
 
 
 
