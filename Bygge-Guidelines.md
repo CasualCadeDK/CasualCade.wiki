@@ -3,6 +3,8 @@
 
 # Animal Slaughter
 - Flat mindst 10x10 område ved center af start position (dyrene spawner i dette område)
+- Spillerne og dyrene må ikke falde i void
+- Gør spille-området til et åbent eller højt oppe til loft da nogen af dyrene kan komme op til 10-15 blocks højt oppe
 
 # Bedwars
 - Mindst 2 hold, højst 10 hold
@@ -16,6 +18,7 @@
 
 # BomberMan
 - Banen skal være lukket i blocks der ikke kan springes (bedrock, obsidian, barrier etc.)
+- Banen må kun være meget lille (maks 20x20) eftersom det kan tage meget tid hvis banen er større
 
 # Build Battle
 - Brug helst 25x25x25 plot med græs i bunden
@@ -94,12 +97,12 @@ Det er desværre ikke muligt at lave baner til dette mini-game (endnu).
 # Survival Games
 - Placer mindst 1 start position, flere ville være bedre.
 - Placer kister rundt i banen, du skal ikke fylde noget i dem.
-- Sørg for man kan komme til spawn fra alle steder, også uden brug af elytra + rakeketter.
+- Sørg for man kan komme til spawn fra alle vinkler, også uden brug af elytra + rakeketter.
 - Sørg for at der altid er en vej til midten, lige meget hvilken størrelse borderen er.
 
 # TNT-Run
 - Alle blocks, spillere kan stå på, skal være normal sand eller gravel, TNT under er ikke nødvendigt
-- Der må ikke være noget steder man kan stå eller hænge som ikke er sand eller gravel (god-spots)
+- Der må ikke være nogen steder man kan stå eller hænge som ikke er sand eller gravel (god-spots)
 
 # UHC
 Det er desværre ikke muligt at lave baner til dette mini-game (endnu).
