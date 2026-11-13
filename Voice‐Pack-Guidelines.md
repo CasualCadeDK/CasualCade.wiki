@@ -8,6 +8,9 @@ Små-børn og forældre, vil høre disse lyde i en omfang, derfor skal dette res
 
 Der er ingen grænser på hverken længden eller antallet af lyde.
 
+Det hjælper en del hvis lyd filerne har ca. samme navn som eksemplerne givet og lydfilen er i formatet `.ogg`.
+Men det okay hvis ikke man kan finde ud af det. Vi konveretere lydfilen selv til `.ogg` hvis det bliver nødvendigt.
+
 # Kategorier (og beskrivelse for hvornår de afspilles)
 
 - greet (Når man vælger tilsvarende voice-pack & når et mini-game skal til at begynde med 40 sekunders nedtælling)
@@ -24,8 +27,8 @@ Der er ingen grænser på hverken længden eller antallet af lyde.
 - 30sec (Nedtælling rammer 30 sekunder når tiden kun løber ud midt i mini-game)
 - 1min (Nedtælling rammer 1 minut, når tiden kun løber ud midt i mini-game)
 - 1left (1 spiller tilbage, fra spillerens eget perspektiv)
-  - Hvis der er 2 spillere og du er en af dem, så afspilles '1left' kategori for dig
-  - Hvis der er 2 spillere men du allerede er ude eller spectator, så afspilles '2left' for dig 
+  - Hvis der er 2 spillere og du er en af dem, så afspilles `1left` kategori for dig
+  - Hvis der er 2 spillere men du allerede er ude eller spectator, så afspilles `2left` for dig 
 - 2left (2 spillere tilbage, fra spillerens eget perspektiv)
 - 3left (3 spillere tilbage, fra spillerens eget perspektiv)
 - color_red (Når farven rød er valgt/vises frem)
