@@ -11,6 +11,8 @@ Der er ingen grænser på hverken længden eller antallet af lyde.
 Det hjælper en del hvis lyd filerne har ca. samme navn som eksemplerne givet og lydfilen er i formatet `.ogg`.
 Men det okay hvis ikke man kan finde ud af det. Vi konveretere lydfilen selv til `.ogg` hvis det bliver nødvendigt.
 
+For eksempler, så send en DM til Mwthorn på Discord.
+
 # Kategorier (og beskrivelse for hvornår de afspilles)
 
 - greet (Når man vælger tilsvarende voice-pack & når et mini-game skal til at begynde med 40 sekunders nedtælling)
